@@ -1,0 +1,14 @@
+#!/usr/bin/env ruby
+# frozen_string_literal: true
+
+# Copyright (C) 2023 Red Hat, Inc.
+# SPDX-License-Identifier: GPL-2.0-or-later
+#
+# Tecla - Keyboard Layout Viewer (Ruby GTK4 version)
+
+require_relative '../lib/tecla'
+
+Adw.init
+
+app = Tecla::Application.new
+app.run(ARGV)
